@@ -1,0 +1,75 @@
+.recipe-page {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.recipe-header {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.recipe-header img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-info h2 {
+  color: #ff5722;
+  margin: 0 0 0.5rem 0;
+}
+
+.fav-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.2rem;
+  background: #ff7043;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.fav-btn:hover {
+  background: #e64a19;
+}
+
+.ingredients,
+.instructions,
+.media {
+  margin-top: 2rem;
+}
+
+.ingredients h3,
+.instructions h3,
+.media h3 {
+  color: #ff5722;
+  margin-bottom: 1rem;
+}
+
+.ingredients ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredients li {
+  margin-bottom: 0.5rem;
+  background: #fff3e0;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.instructions p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.media iframe {
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 560px;
+  border-radius: 12px;
+}
